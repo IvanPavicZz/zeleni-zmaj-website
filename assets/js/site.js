@@ -28,4 +28,4 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-window.matchMedia('(min-width: 641px)').addEventListener('change', closeMenu);
+window.matchMedia('(min-width: 921px)').addEventListener('change', closeMenu);
